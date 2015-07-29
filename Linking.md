@@ -11,26 +11,35 @@ Below are examples of all the different linking types in AZ Databases
 Links to an Category (such as Engineering)
 http://www.swinburne.edu.au/library/search/databases/#/area/engineering
 
+![cat](images/linking-cat.png)
+
 ## Sub-category
 Linking to an Sub-Category (such as Engineering > Civil)
 http://www.swinburne.edu.au/library/search/databases/#/area/engineering/subject/civil
- 
+
+![cat](images/linking-sub-cat.png) 
 ## Letters
 
 Links to Letters (such as G)
 http://www.swinburne.edu.au/library/search/databases/#/letter/G
+
+![cat](images/linking-letter.png)
 
 ## Search
 
 Linking to search results (such as scopus)
 http://www.swinburne.edu.au/library/search/databases/#/search/scopus
 
+![cat](images/linking-search.png)
 ## Title search
 
 Linking to title searches (such as scopus)
 http://www.swinburne.edu.au/library/search/databases/#/search/title%3Ascopus
 
+![cat](images/linking-title.png)
 ## Exact title search
 
 Linking to exact title search (such as "ebscohost")
 http://www.swinburne.edu.au/library/search/databases/#/search/title%3A%20%22ebscohost%22
+
+![cat](images/linking-title-exact.png)
