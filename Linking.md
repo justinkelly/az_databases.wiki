@@ -36,7 +36,7 @@ http://www.swinburne.edu.au/library/search/databases/#/search/scopus
 Linking to title searches (such as scopus)
 http://www.swinburne.edu.au/library/search/databases/#/search/title%3Ascopus
 
-![cat](images/linking-title.png)
+![cat](images/linking-title-search.png)
 ## Exact title search
 
 Linking to exact title search (such as "ebscohost")
