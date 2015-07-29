@@ -6,20 +6,19 @@ note: a general search searches the url, title, description, alt title and other
 refer link and screenshot below
 http://www.swinburne.edu.au/library/search/databases/#/search/ebscohost
 
-!(search)[images/search.png]
-
+![search](images/search.png)
 
 By adding title: to the start of the search query we can limit to a title search for ebscohost, this returns the 2 database with ebscohost in the title
 refer link and screenshot below
 http://www.swinburne.edu.au/library/search/databases/#/search/title%3Aebscohost
 
-!(search)[images/search-title.png]
+![search](images/search-title.png)
 
 By putting quotes around the search term we can limit to an exact title search, this returns just 1 result - which is the main ebscohost database
 refer link and screenshot below
 http://www.swinburne.edu.au/library/search/databases/#/search/title%3A%20%22ebscohost%22
 
-!(search)[images/search-exact.png]
+![search](images/search-exact.png)
  
 By using title searches in AZ Databases you can create links to a group or an single title.
  
