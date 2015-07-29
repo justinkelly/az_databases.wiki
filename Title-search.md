@@ -18,7 +18,7 @@ By putting quotes around the search term we can limit to an exact title search, 
 refer link and screenshot below
 http://www.swinburne.edu.au/library/search/databases/#/search/title%3A%20%22ebscohost%22
 
-![search](images/search-exact.png)
+![search](images/search-title-exact.png)
  
 By using title searches in AZ Databases you can create links to a group or an single title.
  
