@@ -1,4 +1,4 @@
-In the new AZ Database permanent URLs are created for all pages and actions.
+In AZ Database all pages and actioons are permanent URLs
 
 This is so its easy to email (or embed) links to specific parts of AZ Databases.
 
