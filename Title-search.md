@@ -1,9 +1,9 @@
-With the introduction of the new AZ Databases (http://www.swinburne.edu.au/library/search/databases/#) the old database specific pages, such as the Scopus page http://www.swinburne.edu.au/lib/database/scopus.htm will be going away
-So how in the new AZ databases do you link to just 1 specific title?
+How in the new AZ databases do you link to just 1 specific title?
 
 A search for ebscohost in AZ Databases, returns all 42 ebscohost databases in Alma
 note: a general search searches the url, title, description, alt title and other marc fields
 refer link and screenshot below
+
 http://www.swinburne.edu.au/library/search/databases/#/search/ebscohost
 
 ![search](images/search.png)
